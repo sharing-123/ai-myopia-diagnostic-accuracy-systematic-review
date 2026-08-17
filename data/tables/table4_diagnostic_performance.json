@@ -1,0 +1,42 @@
+[
+ {
+  "category": "Myopia status classification",
+  "n": 22,
+  "sens_range": "54-100",
+  "spec_range": "67-100",
+  "n_ext_val": 5,
+  "n_high_rob": 19
+ },
+ {
+  "category": "High myopia detection",
+  "n": 6,
+  "sens_range": "71-98",
+  "spec_range": "72-90",
+  "n_ext_val": 1,
+  "n_high_rob": 4
+ },
+ {
+  "category": "Pathologic myopia / maculopathy detection or grading",
+  "n": 21,
+  "sens_range": "73-100",
+  "spec_range": "82-100",
+  "n_ext_val": 8,
+  "n_high_rob": 8
+ },
+ {
+  "category": "Refraction value estimation",
+  "n": 5,
+  "sens_range": "75-75",
+  "spec_range": "78-78",
+  "n_ext_val": 1,
+  "n_high_rob": 0
+ },
+ {
+  "category": "Other",
+  "n": 1,
+  "sens_range": "NR",
+  "spec_range": "NR",
+  "n_ext_val": 0,
+  "n_high_rob": 0
+ }
+]

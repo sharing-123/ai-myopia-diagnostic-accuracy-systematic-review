@@ -1,0 +1,188 @@
+[
+ {
+  "ref": 8,
+  "study": "Zhang et al (2024)",
+  "domains": "Patient selection",
+  "concern": "Non-consecutive or case-control-style sampling"
+ },
+ {
+  "ref": 10,
+  "study": "Sogawa et al (2020)",
+  "domains": "Index test",
+  "concern": "Decision threshold selected after inspecting the results"
+ },
+ {
+  "ref": 14,
+  "study": "Yang et al (2020)",
+  "domains": "Reference standard",
+  "concern": "Non-cycloplegic or otherwise weak reference standard"
+ },
+ {
+  "ref": 15,
+  "study": "Liu et al (2026)",
+  "domains": "Patient selection, Index test",
+  "concern": "Non-consecutive or case-control-style sampling and decision threshold selected after inspecting the results"
+ },
+ {
+  "ref": 16,
+  "study": "Xiao et al (2026)",
+  "domains": "Index test, Reference standard",
+  "concern": "Decision threshold selected after inspecting the results and non-cycloplegic or otherwise weak reference standard"
+ },
+ {
+  "ref": 17,
+  "study": "Rizzieri et al (2025)",
+  "domains": "Patient selection, Index test",
+  "concern": "Non-consecutive or case-control-style sampling and decision threshold selected after inspecting the results"
+ },
+ {
+  "ref": 18,
+  "study": "Wu et al (2022)",
+  "domains": "Patient selection",
+  "concern": "Non-consecutive or case-control-style sampling"
+ },
+ {
+  "ref": 21,
+  "study": "Choi et al (2021)",
+  "domains": "Patient selection",
+  "concern": "Non-consecutive or case-control-style sampling"
+ },
+ {
+  "ref": 22,
+  "study": "Guan et al (2023)",
+  "domains": "Patient selection, Index test, Reference standard",
+  "concern": "Non-consecutive or case-control-style sampling and decision threshold selected after inspecting the results and non-cycloplegic or otherwise weak reference standard"
+ },
+ {
+  "ref": 23,
+  "study": "Zhang et al (2026)",
+  "domains": "Reference standard",
+  "concern": "Non-cycloplegic or otherwise weak reference standard"
+ },
+ {
+  "ref": 25,
+  "study": "Liu et al (2026)",
+  "domains": "Reference standard",
+  "concern": "Non-cycloplegic or otherwise weak reference standard"
+ },
+ {
+  "ref": 26,
+  "study": "Hua et al (2026)",
+  "domains": "Patient selection, Reference standard",
+  "concern": "Non-consecutive or case-control-style sampling and non-cycloplegic or otherwise weak reference standard"
+ },
+ {
+  "ref": 28,
+  "study": "Xi et al (2025)",
+  "domains": "Reference standard",
+  "concern": "Non-cycloplegic or otherwise weak reference standard"
+ },
+ {
+  "ref": 30,
+  "study": "Yin et al (2026)",
+  "domains": "Patient selection",
+  "concern": "Non-consecutive or case-control-style sampling"
+ },
+ {
+  "ref": 31,
+  "study": "Zhang et al (2025)",
+  "domains": "Patient selection, Reference standard",
+  "concern": "Non-consecutive or case-control-style sampling and non-cycloplegic or otherwise weak reference standard"
+ },
+ {
+  "ref": 33,
+  "study": "Feng et al (2025)",
+  "domains": "Index test",
+  "concern": "Decision threshold selected after inspecting the results"
+ },
+ {
+  "ref": 34,
+  "study": "Wang et al (2026)",
+  "domains": "Flow and timing",
+  "concern": "Unexplained or extensive participant exclusions"
+ },
+ {
+  "ref": 35,
+  "study": "Mu et al (2024)",
+  "domains": "Reference standard",
+  "concern": "Non-cycloplegic or otherwise weak reference standard"
+ },
+ {
+  "ref": 36,
+  "study": "Zhou et al (2026)",
+  "domains": "Patient selection, Index test",
+  "concern": "Non-consecutive or case-control-style sampling and decision threshold selected after inspecting the results"
+ },
+ {
+  "ref": 39,
+  "study": "Shu et al (2024)",
+  "domains": "Patient selection",
+  "concern": "Non-consecutive or case-control-style sampling"
+ },
+ {
+  "ref": 41,
+  "study": "Jain et al (2024)",
+  "domains": "Patient selection, Index test",
+  "concern": "Non-consecutive or case-control-style sampling and decision threshold selected after inspecting the results"
+ },
+ {
+  "ref": 42,
+  "study": "Niu et al (2024)",
+  "domains": "Patient selection",
+  "concern": "Non-consecutive or case-control-style sampling"
+ },
+ {
+  "ref": 43,
+  "study": "Tong et al (2023)",
+  "domains": "Index test, Reference standard",
+  "concern": "Decision threshold selected after inspecting the results and non-cycloplegic or otherwise weak reference standard"
+ },
+ {
+  "ref": 45,
+  "study": "Li et al (2024)",
+  "domains": "Index test",
+  "concern": "Decision threshold selected after inspecting the results"
+ },
+ {
+  "ref": 47,
+  "study": "Gong et al (2024)",
+  "domains": "Index test",
+  "concern": "Decision threshold selected after inspecting the results"
+ },
+ {
+  "ref": 48,
+  "study": "Park et al (2022)",
+  "domains": "Patient selection, Flow and timing",
+  "concern": "Non-consecutive or case-control-style sampling and unexplained or extensive participant exclusions"
+ },
+ {
+  "ref": 49,
+  "study": "Hemelings et al (2021)",
+  "domains": "Patient selection",
+  "concern": "Non-consecutive or case-control-style sampling"
+ },
+ {
+  "ref": 50,
+  "study": "Ma et al (2020)",
+  "domains": "Patient selection",
+  "concern": "Non-consecutive or case-control-style sampling"
+ },
+ {
+  "ref": 52,
+  "study": "Anvesh et al (2025)",
+  "domains": "Patient selection, Index test",
+  "concern": "Non-consecutive or case-control-style sampling and decision threshold selected after inspecting the results"
+ },
+ {
+  "ref": 54,
+  "study": "Syauqie et al (2025)",
+  "domains": "Index test",
+  "concern": "Decision threshold selected after inspecting the results"
+ },
+ {
+  "ref": 55,
+  "study": "Hoerig et al (2024)",
+  "domains": "Index test",
+  "concern": "Decision threshold selected after inspecting the results"
+ }
+]

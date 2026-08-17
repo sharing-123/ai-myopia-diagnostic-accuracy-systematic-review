@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>AI Diagnostic Accuracy for Myopia — Systematic Review</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root {
+    --bg: #0b1220;
+    --panel: #131c2e;
+    --text: #e7edf5;
+    --muted: #9fb3c8;
+    --accent: #F18F01;
+    --border: rgba(255,255,255,0.12);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: Georgia, 'Times New Roman', serif;
+    line-height: 1.65;
+  }
+  .wrap { max-width: 1000px; margin: 0 auto; padding: 0 24px 80px; }
+  .banner { width: 100%; display: block; }
+  h1 { font-size: 28px; text-align: center; margin: 28px 0 4px; }
+  .sub { text-align: center; color: var(--muted); font-size: 15px; margin-bottom: 40px; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; margin-top: 20px; }
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 22px;
+    text-decoration: none;
+    color: var(--text);
+    transition: transform 0.15s ease, border-color 0.15s ease;
+    display: block;
+  }
+  .card:hover { transform: translateY(-3px); border-color: var(--accent); }
+  .card h2 { font-size: 17px; margin: 0 0 8px; color: var(--text); }
+  .card p { font-size: 13.5px; color: var(--muted); margin: 0; }
+  .tag {
+    display: inline-block; font-size: 11px; letter-spacing: 0.04em;
+    color: var(--accent); text-transform: uppercase; margin-bottom: 10px;
+  }
+  a.repo-link { color: var(--accent); }
+  footer { text-align: center; color: var(--muted); font-size: 12.5px; margin-top: 60px; }
+</style>
+</head>
+<body>
+  <img class="banner" src="banner.gif" alt="Rotating 3D evidence map of the 55 included studies">
+  <div class="wrap">
+    <h1>Diagnostic Accuracy of Artificial Intelligence for Detection of Myopia</h1>
+    <p class="sub">Interactive figures from the systematic review of 55 studies, 2020 through 2026</p>
+
+    <div class="cards">
+      <a class="card" href="../figures/interactive/sensitivity_specificity.html">
+        <span class="tag">Figure</span>
+        <h2>Sensitivity and specificity</h2>
+        <p>Every study with a usable sensitivity and specificity pair, coloured by target condition. Hover a point for the study, its numbers, and its overall QUADAS-2 rating.</p>
+      </a>
+      <a class="card" href="../figures/interactive/evidence_map.html">
+        <span class="tag">Figure</span>
+        <h2>Evidence map</h2>
+        <p>Target condition against input modality, one cell per combination, coloured by how many studies fall there.</p>
+      </a>
+      <a class="card" href="../figures/interactive/risk_of_bias_by_domain.html">
+        <span class="tag">Figure</span>
+        <h2>Risk of bias by domain</h2>
+        <p>The QUADAS-2 judgement, low, unclear, or high, for all 55 studies across each of the four domains.</p>
+      </a>
+    </div>
+
+    <footer>
+      Full data, extraction, and manuscript in the <a class="repo-link" href="https://github.com/sharing-123/ai-myopia-diagnostic-accuracy-systematic-review">repository</a>.
+    </footer>
+  </div>
+</body>
+</html>

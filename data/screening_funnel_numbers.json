@@ -1,0 +1,49 @@
+{
+ "by_source_raw": {
+  "Europe PMC": 931,
+  "ScienceDirect": 341,
+  "Scopus": 2570,
+  "PubMed": 1099,
+  "medRxiv": 56,
+  "Cochrane": 112
+ },
+ "n_identified": 5109,
+ "n_duplicates": 2373,
+ "n_screened": 2736,
+ "n_ta_excluded": 1970,
+ "n_sought": 766,
+ "n_not_retrieved": 2,
+ "n_assessed": 764,
+ "n_elig_excluded": 429,
+ "n_included": 335,
+ "elig_reason_counts": {
+  "E2_no_human_sample_reported": 246,
+  "E1_no_quantitative_outcome": 183
+ },
+ "ta_reason_counts": {
+  "R4a_review_type": 54,
+  "R3_no_ai_ml": 716,
+  "R2_offtopic_primary_focus": 66,
+  "R6_language": 165,
+  "R4b_case_report": 50,
+  "R2_nonophthalmic_usage": 186,
+  "R5_animal_nonhuman": 5,
+  "R4d_protocol": 4,
+  "R4e_conference_abstract": 255,
+  "R4c_editorial": 17,
+  "R2_no_refractive_error": 439,
+  "R7_outcome_mismatch": 12,
+  "R0_no_title": 1
+ },
+ "n_manual_reviewed": 335,
+ "n_manual_excluded": 111,
+ "n_included_FINAL": 224,
+ "n_strict_round2_excluded": 8,
+ "n_included_STRICT": 216,
+ "n_scope_excluded": 94,
+ "n_included_NARROWED": 122,
+ "n_diag_reviewed": 122,
+ "n_excl_prognostic": 32,
+ "n_excl_other_diag": 15,
+ "n_included_DIAGNOSTIC_FINAL": 75
+}
